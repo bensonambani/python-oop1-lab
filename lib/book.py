@@ -13,7 +13,7 @@ class Book:
 
     @page_count.setter
     def page_count(self, value):
-        # Only accept integers; otherwise print a message and keep the old value
+        # Only accept integers; otherwise print a message
         if isinstance(value, int):
             self._page_count = value
         else:
