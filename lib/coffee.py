@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 
 class Coffee:
-    """A coffee carried by the bookstore."""
-
     SIZES = ("Small", "Medium", "Large")
 
     def __init__(self, size, price):
@@ -15,7 +13,6 @@ class Coffee:
 
     @size.setter
     def size(self, value):
-        # Only Small, Medium, or Large are allowed
         if value in Coffee.SIZES:
             self._size = value
         else:

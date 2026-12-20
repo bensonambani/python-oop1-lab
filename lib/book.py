@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 
 class Book:
-    """A book that can be read online."""
-
     def __init__(self, title, page_count):
         self.title = title
         self.page_count = page_count
@@ -13,7 +11,6 @@ class Book:
 
     @page_count.setter
     def page_count(self, value):
-        # Only accept integers; otherwise print a message
         if isinstance(value, int):
             self._page_count = value
         else:
